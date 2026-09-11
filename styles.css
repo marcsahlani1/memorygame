@@ -1,0 +1,82 @@
+.table div{
+    display: inline-block;
+    background: black;
+}
+
+.table img{
+    visibility: hidden;
+}
+
+#table2{
+    pointer-events: none;
+}
+
+.correct img{
+    visibility: visible;
+    pointer-events: none;
+}
+.correct{
+    pointer-events: none;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+#table1,
+#table2 {
+    width: 45%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+}
+img{
+    width: 150px;
+    height: 150px;
+}
+
+@media (max-width: 1200px) {
+    .wrapper {
+        gap: 25px;
+    }
+
+    #table1,
+    #table2 {
+        width: 48%;
+    }
+    
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #table1,
+    #table2 {
+        width: 90%;
+    }
+}
+.popup{
+    display: block;
+    position: fixed;
+    margin: auto;
+    inset: 0;
+    width: 70%;
+    height: 70%;
+    background: white;
+    z-index: 9999;
+    box-shadow: 0 0 300px 300px rgb(142, 194, 63);
+    border-radius: 40px;
+
+}
+.popup *{
+    width: 50%;
+    font-size: 2rem;
+}
